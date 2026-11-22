@@ -1,0 +1,277 @@
+{
+  "graph": {
+    "source_file": "city.osm",
+    "source_sha256": "531db42727427de53b838839546c225a135a21e7183e4b0d101a469cf1ae288e",
+    "source_note": "SYNTHETIC demo city",
+    "built_at": "2026-11-18T12:31:26+00:00",
+    "n_nodes": 83192,
+    "n_edges": 334188,
+    "rules_version": "2026.11-r1"
+  },
+  "forecast": {
+    "version": "mock-20261118T1245Z",
+    "source": "mock",
+    "is_mock": true,
+    "generated_at": "2026-11-18T12:47:00Z"
+  },
+  "departure": "2026-11-18T12:45:00Z",
+  "pairs_requested": 1000,
+  "pairs_sampled": 1000,
+  "seed": 2026,
+  "distance_band_km": [
+    1.0,
+    8.0
+  ],
+  "machine": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v595-x86_64-with-glibc2.39",
+    "processor": "x86_64"
+  },
+  "by_mode": {
+    "motorcycle": {
+      "routes_ok": 1000,
+      "errors": 0,
+      "invalid_routes": 0,
+      "compute_ms": {
+        "median": 56.1,
+        "p95": 166.4,
+        "max": 336.7
+      },
+      "fastest": {
+        "n": 1000,
+        "median_distance_km": 6.11,
+        "median_duration_min": 14.79,
+        "median_exposure": 798.2,
+        "exposure_reduction_pct": {
+          "mean": 0,
+          "median": 0.0,
+          "p90": 0
+        },
+        "time_penalty_pct": {
+          "mean": 0,
+          "median": 0.0,
+          "p90": 0
+        },
+        "share_identical_to_fastest": 1.0
+      },
+      "cleanest": {
+        "n": 1000,
+        "median_distance_km": 6.16,
+        "median_duration_min": 14.87,
+        "median_exposure": 780.1,
+        "exposure_reduction_pct": {
+          "mean": 2.31,
+          "median": 0.96,
+          "p90": 6.85
+        },
+        "time_penalty_pct": {
+          "mean": 0.62,
+          "median": 0.36,
+          "p90": 1.54
+        },
+        "share_identical_to_fastest": 0.254
+      },
+      "balanced": {
+        "n": 1000,
+        "median_distance_km": 6.14,
+        "median_duration_min": 14.85,
+        "median_exposure": 780.7,
+        "exposure_reduction_pct": {
+          "mean": 2.21,
+          "median": 0.86,
+          "p90": 6.67
+        },
+        "time_penalty_pct": {
+          "mean": 0.36,
+          "median": 0.15,
+          "p90": 1.09
+        },
+        "share_identical_to_fastest": 0.328
+      }
+    },
+    "ebike": {
+      "routes_ok": 1000,
+      "errors": 0,
+      "invalid_routes": 0,
+      "compute_ms": {
+        "median": 54.5,
+        "p95": 166.3,
+        "max": 259.1
+      },
+      "fastest": {
+        "n": 1000,
+        "median_distance_km": 5.99,
+        "median_duration_min": 18.22,
+        "median_exposure": 984.3,
+        "exposure_reduction_pct": {
+          "mean": 0,
+          "median": 0.0,
+          "p90": 0
+        },
+        "time_penalty_pct": {
+          "mean": 0,
+          "median": 0.0,
+          "p90": 0
+        },
+        "share_identical_to_fastest": 1.0
+      },
+      "cleanest": {
+        "n": 1000,
+        "median_distance_km": 6.06,
+        "median_duration_min": 18.39,
+        "median_exposure": 964.0,
+        "exposure_reduction_pct": {
+          "mean": 2.01,
+          "median": 0.67,
+          "p90": 5.93
+        },
+        "time_penalty_pct": {
+          "mean": 0.83,
+          "median": 0.4,
+          "p90": 2.37
+        },
+        "share_identical_to_fastest": 0.266
+      },
+      "balanced": {
+        "n": 1000,
+        "median_distance_km": 6.03,
+        "median_duration_min": 18.31,
+        "median_exposure": 965.6,
+        "exposure_reduction_pct": {
+          "mean": 1.86,
+          "median": 0.5,
+          "p90": 5.74
+        },
+        "time_penalty_pct": {
+          "mean": 0.42,
+          "median": 0.09,
+          "p90": 1.3
+        },
+        "share_identical_to_fastest": 0.358
+      }
+    },
+    "bicycle": {
+      "routes_ok": 1000,
+      "errors": 0,
+      "invalid_routes": 0,
+      "compute_ms": {
+        "median": 53.9,
+        "p95": 166.3,
+        "max": 248.5
+      },
+      "fastest": {
+        "n": 1000,
+        "median_distance_km": 6.01,
+        "median_duration_min": 26.31,
+        "median_exposure": 1419.8,
+        "exposure_reduction_pct": {
+          "mean": 0,
+          "median": 0.0,
+          "p90": 0
+        },
+        "time_penalty_pct": {
+          "mean": 0,
+          "median": 0.0,
+          "p90": 0
+        },
+        "share_identical_to_fastest": 1.0
+      },
+      "cleanest": {
+        "n": 1000,
+        "median_distance_km": 6.08,
+        "median_duration_min": 26.52,
+        "median_exposure": 1385.8,
+        "exposure_reduction_pct": {
+          "mean": 2.31,
+          "median": 0.98,
+          "p90": 6.69
+        },
+        "time_penalty_pct": {
+          "mean": 0.67,
+          "median": 0.39,
+          "p90": 1.59
+        },
+        "share_identical_to_fastest": 0.226
+      },
+      "balanced": {
+        "n": 1000,
+        "median_distance_km": 6.06,
+        "median_duration_min": 26.47,
+        "median_exposure": 1385.8,
+        "exposure_reduction_pct": {
+          "mean": 2.2,
+          "median": 0.82,
+          "p90": 6.51
+        },
+        "time_penalty_pct": {
+          "mean": 0.37,
+          "median": 0.17,
+          "p90": 1.07
+        },
+        "share_identical_to_fastest": 0.306
+      }
+    },
+    "walk": {
+      "routes_ok": 201,
+      "errors": 0,
+      "invalid_routes": 0,
+      "compute_ms": {
+        "median": 9.9,
+        "p95": 29.5,
+        "max": 239.8
+      },
+      "fastest": {
+        "n": 201,
+        "median_distance_km": 2.6,
+        "median_duration_min": 32.49,
+        "median_exposure": 1698.9,
+        "exposure_reduction_pct": {
+          "mean": 0,
+          "median": 0,
+          "p90": 0
+        },
+        "time_penalty_pct": {
+          "mean": 0,
+          "median": 0,
+          "p90": 0
+        },
+        "share_identical_to_fastest": 1.0
+      },
+      "cleanest": {
+        "n": 201,
+        "median_distance_km": 2.61,
+        "median_duration_min": 32.64,
+        "median_exposure": 1694.3,
+        "exposure_reduction_pct": {
+          "mean": 0.4,
+          "median": 0,
+          "p90": 1.32
+        },
+        "time_penalty_pct": {
+          "mean": 0.32,
+          "median": 0,
+          "p90": 1.13
+        },
+        "share_identical_to_fastest": 0.502
+      },
+      "balanced": {
+        "n": 201,
+        "median_distance_km": 2.6,
+        "median_duration_min": 32.49,
+        "median_exposure": 1694.3,
+        "exposure_reduction_pct": {
+          "mean": 0.31,
+          "median": 0,
+          "p90": 0.97
+        },
+        "time_penalty_pct": {
+          "mean": 0.1,
+          "median": 0,
+          "p90": 0.29
+        },
+        "share_identical_to_fastest": 0.682
+      }
+    }
+  },
+  "disclaimer": "Reductions in ESTIMATED exposure on a PREDICTED field; not measured or inhaled exposure. Forecast is MOCK data: numbers do not describe Hanoi."
+}

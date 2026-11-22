@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="cleanroute-synthetic">
+  <node id="1" version="1" lat="21.0200000" lon="105.8300000"/>
+  <node id="2" version="1" lat="21.0200000" lon="105.8309700"/>
+  <node id="3" version="1" lat="21.0200000" lon="105.8319400"/>
+  <node id="4" version="1" lat="21.0209000" lon="105.8300000"/>
+  <node id="5" version="1" lat="21.0209000" lon="105.8309700">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="6" version="1" lat="21.0209000" lon="105.8319400"/>
+  <node id="7" version="1" lat="21.0218000" lon="105.8300000"/>
+  <node id="8" version="1" lat="21.0218000" lon="105.8309700"/>
+  <node id="9" version="1" lat="21.0218000" lon="105.8319400"/>
+  <node id="50" version="1" lat="21.0204500" lon="105.8299515"/>
+  <node id="60" version="1" lat="21.0209000" lon="105.8318430"/>
+  <node id="71" version="1" lat="21.0218000" lon="105.8329100"/>
+  <node id="72" version="1" lat="21.0221600" lon="105.8332980"/>
+  <node id="73" version="1" lat="21.0214400" lon="105.8332980"/>
+  <node id="74" version="1" lat="21.0225200" lon="105.8336860"/>
+  <node id="75" version="1" lat="21.0210800" lon="105.8336860"/>
+  <node id="81" version="1" lat="21.0200000" lon="105.8358200"/>
+  <node id="82" version="1" lat="21.0200000" lon="105.8363050"/>
+  <way id="101" version="1">
+    <nd ref="1"/>
+    <nd ref="2"/>
+    <nd ref="3"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Oneway St"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="oneway:bicycle" v="no"/>
+    <tag k="note" v="SYNTHETIC"/>
+  </way>
+  <way id="102" version="1">
+    <nd ref="4"/>
+    <nd ref="5"/>
+    <nd ref="6"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="name" v="Middle Rd"/>
+    <tag k="note" v="SYNTHETIC"/>
+  </way>
+  <way id="103" version="1">
+    <nd ref="1"/>
+    <nd ref="50"/>
+    <nd ref="4"/>
+    <nd ref="7"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="West St"/>
+    <tag k="note" v="SYNTHETIC"/>
+  </way>
+  <way id="104" version="1">
+    <nd ref="3"/>
+    <nd ref="6"/>
+    <nd ref="9"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="East St"/>
+    <tag k="note" v="SYNTHETIC"/>
+  </way>
+  <way id="105" version="1">
+    <nd ref="7"/>
+    <nd ref="8"/>
+    <nd ref="9"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="North St"/>
+    <tag k="note" v="SYNTHETIC"/>
+  </way>
+  <way id="106" version="1">
+    <nd ref="2"/>
+    <nd ref="5"/>
+    <tag k="highway" v="footway"/>
+    <tag k="name" v="Footpath"/>
+    <tag k="note" v="SYNTHETIC"/>
+  </way>
+  <way id="107" version="1">
+    <nd ref="5"/>
+    <nd ref="8"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="name" v="Elevated"/>
+    <tag k="motorcycle" v="no"/>
+    <tag k="note" v="SYNTHETIC"/>
+  </way>
+  <way id="110" version="1">
+    <nd ref="7"/>
+    <nd ref="60"/>
+    <nd ref="9"/>
+    <tag k="highway" v="motorway"/>
+    <tag k="name" v="Expressway"/>
+    <tag k="note" v="SYNTHETIC"/>
+  </way>
+  <way id="111" version="1">
+    <nd ref="4"/>
+    <nd ref="8"/>
+    <tag k="highway" v="service"/>
+    <tag k="access" v="private"/>
+    <tag k="note" v="SYNTHETIC"/>
+  </way>
+  <way id="112" version="1">
+    <nd ref="71"/>
+    <nd ref="73"/>
+    <nd ref="72"/>
+    <nd ref="71"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="junction" v="roundabout"/>
+    <tag k="note" v="SYNTHETIC"/>
+  </way>
+  <way id="113" version="1">
+    <nd ref="9"/>
+    <nd ref="71"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="name" v="Link"/>
+    <tag k="note" v="SYNTHETIC"/>
+  </way>
+  <way id="114" version="1">
+    <nd ref="72"/>
+    <nd ref="74"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Exit North"/>
+    <tag k="note" v="SYNTHETIC"/>
+  </way>
+  <way id="115" version="1">
+    <nd ref="73"/>
+    <nd ref="75"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Exit South"/>
+    <tag k="note" v="SYNTHETIC"/>
+  </way>
+  <way id="120" version="1">
+    <nd ref="81"/>
+    <nd ref="82"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Island"/>
+    <tag k="note" v="SYNTHETIC"/>
+  </way>
+  <relation id="901" version="1">
+    <member type="way" ref="103" role="from"/>
+    <member type="node" ref="4" role="via"/>
+    <member type="way" ref="102" role="to"/>
+    <tag k="type" v="restriction"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="except" v="bicycle"/>
+  </relation>
+</osm>

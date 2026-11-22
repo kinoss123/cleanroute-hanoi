@@ -1,0 +1,84 @@
+{
+  "modes": {
+    "motorcycle": {
+      "edges": 309318,
+      "km": 12812.8,
+      "components": 1,
+      "largest_nodes": 83192,
+      "nodes_with_edges": 83192
+    },
+    "ebike": {
+      "edges": 320139,
+      "km": 13258.9,
+      "components": 1,
+      "largest_nodes": 83192,
+      "nodes_with_edges": 83192
+    },
+    "bicycle": {
+      "edges": 320139,
+      "km": 13258.9,
+      "components": 1,
+      "largest_nodes": 83192,
+      "nodes_with_edges": 83192
+    },
+    "walk": {
+      "edges": 334188,
+      "km": 13890.5,
+      "components": 1,
+      "largest_nodes": 83192,
+      "nodes_with_edges": 83192
+    }
+  },
+  "checks": [
+    {
+      "name_contains": "Vành đai 3 trên cao",
+      "mode": "motorcycle",
+      "expect": "forbidden",
+      "note": "Elevated Ring Road 3: motorcycles prohibited",
+      "verified_by": null,
+      "edges_found": 0,
+      "edges_allowed": 0,
+      "status": "NOT_FOUND"
+    },
+    {
+      "name_contains": "Vành đai 2 trên cao",
+      "mode": "motorcycle",
+      "expect": "forbidden",
+      "note": "Elevated Ring Road 2 section: motorcycles prohibited",
+      "verified_by": null,
+      "edges_found": 0,
+      "edges_allowed": 0,
+      "status": "NOT_FOUND"
+    },
+    {
+      "name_contains": "Vành đai 3 trên cao",
+      "mode": "bicycle",
+      "expect": "forbidden",
+      "note": "Elevated roads closed to non-motorised traffic",
+      "verified_by": null,
+      "edges_found": 0,
+      "edges_allowed": 0,
+      "status": "NOT_FOUND"
+    },
+    {
+      "name_contains": "Đinh Tiên Hoàng",
+      "mode": "motorcycle",
+      "expect": "allowed",
+      "note": "Main road east of Hoan Kiem Lake (open outside walking-street hours)",
+      "verified_by": null,
+      "edges_found": 0,
+      "edges_allowed": 0,
+      "status": "NOT_FOUND"
+    },
+    {
+      "name_contains": "Synthetic Elevated",
+      "mode": "motorcycle",
+      "expect": "forbidden",
+      "note": "Synthetic test graph only",
+      "verified_by": "test-fixture",
+      "edges_found": 0,
+      "edges_allowed": 0,
+      "status": "OK (way excluded: closed to all modes)"
+    }
+  ]
+}

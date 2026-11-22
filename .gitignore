@@ -1,0 +1,13 @@
+.env
+secrets/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+frontend/dist/
+backend/data/*.osm
+backend/data/*.osm.pbf
+backend/data/*.part
+backend/data/graph.npz
+backend/reports/
+.venv/

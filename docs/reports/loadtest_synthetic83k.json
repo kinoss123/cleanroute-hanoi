@@ -1,0 +1,43 @@
+{
+  "url": "http://localhost:8000",
+  "requests": 300,
+  "concurrency": 8,
+  "wall_s": 8.37,
+  "throughput_rps": 35.9,
+  "endpoints": {
+    "GET /pollution/map": {
+      "n": 63,
+      "p50_ms": 42.4,
+      "p95_ms": 109.2,
+      "p99_ms": 124.1,
+      "mean_ms": 48.8,
+      "status_codes": {
+        "200": 63
+      },
+      "unexpected_errors": 0
+    },
+    "POST /routes": {
+      "n": 204,
+      "p50_ms": 178.0,
+      "p95_ms": 874.5,
+      "p99_ms": 1138.7,
+      "mean_ms": 298.6,
+      "status_codes": {
+        "200": 201,
+        "400": 3
+      },
+      "unexpected_errors": 0
+    },
+    "POST /pollution/query": {
+      "n": 33,
+      "p50_ms": 36.2,
+      "p95_ms": 80.2,
+      "p99_ms": 138.7,
+      "mean_ms": 40.4,
+      "status_codes": {
+        "200": 33
+      },
+      "unexpected_errors": 0
+    }
+  }
+}
