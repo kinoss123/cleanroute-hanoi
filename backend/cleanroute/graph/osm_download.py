@@ -24,6 +24,8 @@ from ..geo import INNER_HANOI, BBox
 
 OVERPASS_URLS = (
     "https://overpass-api.de/api/interpreter",
+    "https://overpass.private.coffee/api/interpreter",
+    "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
     "https://overpass.kumi.systems/api/interpreter",
 )
 
@@ -52,7 +54,10 @@ def download(out: Path, bbox: BBox = INNER_HANOI, retries: int = 3) -> Path:
             try:
                 print(f"POST {url} (attempt {attempt + 1}) ...", flush=True)
                 tmp = out.with_suffix(out.suffix + ".part")
-                with httpx.stream("POST", url, data={"data": query}, timeout=httpx.Timeout(900, connect=30)) as r:
+                # overpass-api.de answers 406 to clients without a descriptive User-Agent
+                headers = {"User-Agent": "CleanRoute/1.0 (USTH course project; osm_download.py)", "Accept": "*/*"}
+                with httpx.stream("POST", url, data={"data": query}, headers=headers,
+                                  timeout=httpx.Timeout(900, connect=30)) as r:
                     r.raise_for_status()
                     with open(tmp, "wb") as f:
                         for chunk in r.iter_bytes(1 << 20):
@@ -65,7 +70,7 @@ def download(out: Path, bbox: BBox = INNER_HANOI, retries: int = 3) -> Path:
                 return out
             except Exception as exc:  # noqa: BLE001 - try the next mirror
                 last_exc = exc
-                print(f"  failed: {exc}", file=sys.stderr)
+                print(f"  failed: {type(exc).__name__}: {exc}", file=sys.stderr, flush=True)
         time.sleep(10 * (attempt + 1))
     raise RuntimeError(f"Overpass download failed: {last_exc}")
 
